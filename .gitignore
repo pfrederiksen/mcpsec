@@ -1,0 +1,17 @@
+# Binaries
+/bin/
+/dist/
+/mcpsec
+*.exe
+*.test
+*.out
+coverage.*
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local env
+.env
+.env.*
